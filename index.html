@@ -24,7 +24,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cairo',sans-ser
 .seal{position:absolute;z-index:3;left:50%;top:54%;width:64px;height:64px;transform:translate(-50%,-50%);border-radius:50%;border:4px solid #b32a22;background:#8a1d18 center/cover;display:grid;place-items:center;font-size:26px;box-shadow:0 0 12px #b32a2255}
 .lbl{letter-spacing:.3em;font-size:11px;color:#666;direction:ltr}
 input,textarea{font:inherit;color:var(--ink);background:#fffaf6;border:1px solid var(--pink);border-radius:14px;padding:10px 14px;width:100%}
-#pw{max-width:280px;text-align:center;border-radius:30px}
+#pw{max-width:280px;text-align:center;border-radius:30px;-webkit-appearance:none;appearance:none;font-size:16px;-webkit-user-select:text;user-select:text;position:relative;z-index:6;touch-action:manipulation}
 button{font:inherit;cursor:pointer;border:1px solid var(--rose);background:var(--pink);color:var(--ink);border-radius:30px;padding:10px 26px}
 .red{background:linear-gradient(#c4513c,#a63a29);color:#fff;border:0;box-shadow:0 6px 14px #b8412f55}
 #err{color:var(--red);min-height:20px;font-size:14px}
@@ -74,7 +74,7 @@ figcaption{padding:12px;text-align:center}
 <section class="scr on" id="s1">
  <div class="env"><div class="tag"><small>LOVE</small><b id="envT"></b></div><div class="seal" id="seal">❤️</div></div>
  <div class="lbl">ENTER THE SECRET WORD</div>
- <input id="pw" type="text" placeholder="✦ password ✦" autocomplete="off">
+ <input id="pw" type="text" placeholder="✦ password ✦" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
  <button class="red" id="go">💕 Unlock 💕</button>
  <div id="err"></div>
 </section>
